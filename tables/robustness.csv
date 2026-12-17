@@ -1,0 +1,6 @@
+,"5 bp, p > 0.50","10 bp, p > 0.50","5 bp, p > 0.52"
+Trend rule,0.117,0.094,0.117
+Trend + logit,0.488,0.461,0.416
+Trend + logit with GPR,0.183,0.148,0.061
+Trend + AdaBoost,-0.006,-0.043,0.071
+Trend + AdaBoost with GPR,0.095,0.047,0.033

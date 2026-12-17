@@ -1,0 +1,7 @@
+,ann_return,ann_volatility,sharpe,max_drawdown,hit_rate,weeks,share_in_market
+Buy and hold,0.095,0.283,0.336,-0.666,0.533,977.0,1.0
+Trend rule,0.032,0.27,0.117,-0.754,0.517,977.0,1.0
+Trend + logit,0.083,0.17,0.488,-0.273,0.446,977.0,0.557
+Trend + logit with GPR,0.032,0.174,0.183,-0.372,0.432,977.0,0.583
+Trend + AdaBoost,-0.001,0.194,-0.006,-0.73,0.417,977.0,0.536
+Trend + AdaBoost with GPR,0.015,0.159,0.095,-0.727,0.415,977.0,0.534

@@ -1,0 +1,5 @@
+,ann_mean_diff,t_stat,p_value
+Trend rule vs Trend + logit,0.051,1.049,0.294
+Trend + logit vs Trend + logit with GPR,-0.051,-2.963,0.003
+Trend + AdaBoost vs Trend + AdaBoost with GPR,0.016,0.57,0.569
+Trend rule vs Trend + logit with GPR,0.0,0.004,0.997

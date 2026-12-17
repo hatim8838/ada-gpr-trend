@@ -1,0 +1,8 @@
+,high-risk weeks,high-risk weeks,high-risk weeks,high-risk weeks,other weeks,other weeks,other weeks,other weeks
+,ann_return,sharpe,hit_rate,weeks,ann_return,sharpe,hit_rate,weeks
+Buy and hold,0.213,0.701,0.51,98.0,0.082,0.291,0.536,879.0
+Trend rule,-0.259,-0.86,0.449,98.0,0.064,0.241,0.524,879.0
+Trend + logit,-0.017,-0.075,0.408,98.0,0.094,0.578,0.451,879.0
+Trend + logit with GPR,-0.201,-0.85,0.316,98.0,0.058,0.35,0.445,879.0
+Trend + AdaBoost,-0.016,-0.073,0.367,98.0,0.001,0.003,0.422,879.0
+Trend + AdaBoost with GPR,-0.222,-1.21,0.276,98.0,0.041,0.266,0.43,879.0

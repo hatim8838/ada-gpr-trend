@@ -39,7 +39,7 @@ Functions used by more than one notebook are in `src/`: `data_utils.py` (loading
 
 | File | Source | Series | Licence / terms |
 |---|---|---|---|
-| `ai_gpr_daily.csv` | Caldara and Iacoviello, AI-GPR index, matteoiacoviello.com/ai_gpr.html | daily index and sub-indices | provided by the authors for research use; cite Caldara and Iacoviello |
+| `ai_gpr_daily.csv` | Iacoviello and Tong (2026), AI-GPR index, matteoiacoviello.com/ai_gpr.html | daily index and sub-indices | provided by the authors for research use; cite Iacoviello and Tong (2026) |
 | `wti_spot.csv`, `brent_spot.csv` | FRED, from the U.S. EIA | DCOILWTICO, DCOILBRENTEU | public domain (EIA) |
 | `eurusd.csv` | FRED, from the Federal Reserve H.10 | DEXUSEU | public domain |
 | `yield_10y.csv`, `real_yield_10y.csv` | FRED, from the U.S. Treasury | DGS10, DFII10 | public domain |

@@ -51,7 +51,7 @@ def common_features(weekly):
     out = pd.DataFrame(index=weekly.index)
     out["log_vix"] = np.log(weekly["vix"])
     out["d_vix"] = weekly["vix"].diff()
-    out["ret_eurusd"] = weekly["eurusd"].pct_change()
+    out["ret_eurusd"] = weekly["eurusd"].pct_change(fill_method=None)
     out["d_yield_10y"] = weekly["yield_10y"].diff()
 
     out["log_gpr_ai"] = np.log(weekly["gpr_ai"])

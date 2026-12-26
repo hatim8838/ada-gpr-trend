@@ -1,0 +1,5 @@
+,mean_weekly_return,sharpe,t_stat,obs
+week of the shock,0.003,0.474,0.651,98.0
+following week,-0.005,-0.839,-1.151,98.0
+"following week, short positions",-0.014,,,96.0
+"following week, long positions",-0.001,,,198.0

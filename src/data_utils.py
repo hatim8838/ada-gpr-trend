@@ -99,7 +99,7 @@ def _is_pre_delivery_month(month):
 
 def daily_returns_without_rolls(close, roll_days):
     """Simple daily returns with the roll-day returns set to 0 (that day is dropped)."""
-    r = close.pct_change()
+    r = close.pct_change(fill_method=None)
     r.loc[r.index.isin(roll_days)] = 0.0
     return r
 

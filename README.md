@@ -9,7 +9,7 @@ ADA semester project, HEC Lausanne, autumn 2026. Author: Hatim Dekkak.
 
 ## Main result
 
-At the weekly horizon, the AI-GPR index does not help. Adding it to a logistic regression makes the out-of-sample forecasts significantly worse (Diebold-Mariano p ≈ 0.04), and the strategy built on them earns 5 % a year less (p ≈ 0.003). AdaBoost over decision trees does significantly worse than the logistic regression, with or without the index. The best strategy, a trend rule filtered by a logistic regression without the index, reaches a Sharpe ratio of 0.49 over 2008-2026, against 0.12 for the trend rule alone; that gain is not statistically significant.
+At the weekly horizon, the AI-GPR index does not help. Adding it to a logistic regression makes the out-of-sample forecasts worse (Diebold-Mariano p ≈ 0.04, but 0.35 when ten Brent weeks with missing prices are treated differently), and the strategy built on them earns 5 % a year less (p ≈ 0.003). AdaBoost over decision trees does significantly worse than the logistic regression, with or without the index. The best strategy, a trend rule filtered by a logistic regression without the index, reaches a Sharpe ratio of 0.49 over 2008-2026, against 0.12 for the trend rule alone; that gain is not statistically significant.
 
 ## Install
 

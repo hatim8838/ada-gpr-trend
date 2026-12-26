@@ -1,4 +1,4 @@
-# AI tool: Claude (Anthropic). Asked for: loading, cleaning and download functions, detection of gold futures roll days.
+# Written with the help of Claude (Anthropic), used as a coding assistant to write: loading, cleaning and download functions, detection of gold futures roll days.
 """Shared helpers for loading and cleaning the raw data.
 
 Used by notebooks/01_get_data.ipynb and notebooks/02_clean.ipynb.

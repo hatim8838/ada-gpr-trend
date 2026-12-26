@@ -1,4 +1,4 @@
-# AI tool: Claude (Anthropic). Asked for: trend signal, prediction target, explanatory variables.
+# Written with the help of Claude (Anthropic), used as a coding assistant to write: trend signal, prediction target, explanatory variables.
 """Trend signal, prediction target and explanatory variables.
 
 Used by notebooks/03_features.ipynb (to build the table) and by the modelling

@@ -1,4 +1,4 @@
-# AI tool: Claude (Anthropic). Asked for: common figure style, saving of figures.
+# Written with the help of Claude (Anthropic), used as a coding assistant to write: common figure style, saving of figures.
 """Common style for the figures of the paper.
 
 Every notebook that draws a figure calls `set_style()` once and saves each figure

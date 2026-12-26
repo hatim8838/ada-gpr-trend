@@ -1,4 +1,4 @@
-# AI tool: Claude (Anthropic). Asked for: strategy returns, performance measures, test on return differences.
+# Written with the help of Claude (Anthropic), used as a coding assistant to write: strategy returns, performance measures, test on return differences.
 """Performance measures for weekly strategy returns."""
 import numpy as np
 import pandas as pd

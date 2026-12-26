@@ -1,3 +1,4 @@
+# AI tool: Claude (Anthropic). Asked for: models, walk-forward validation, Diebold-Mariano test.
 """Models and walk-forward validation used by notebooks/04_models.ipynb."""
 import warnings
 
